@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories - DropShipDreams</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex">
+                    <div class="flex-shrink-0 flex items-center">
+                        <span class="text-xl font-bold text-indigo-600">DropShipDreams</span>
+                    </div>
+                    <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                        <a href="index.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Home</a>
+                        <a href="products.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Products</a>
+                        <a href="#" class="border-indigo-500 text-gray-900 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Categories</a>
+                        <a href="about.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">About</a>
+                        <a href="contact.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Contact</a>
+                    </div>
+                </div>
+                <div class="hidden sm:ml-6 sm:flex sm:items-center">
+                    <button class="p-1 rounded-full text-gray-400 hover:text-gray-500">
+                        <i data-feather="search"></i>
+                    </button>
+                    <button class="ml-4 p-1 rounded-full text-gray-400 hover:text-gray-500">
+                        <i data-feather="user"></i>
+                    </button>
+                    <div class="ml-4 flow-root lg:ml-6">
+                        <button class="group flex items-center p-2">
+                            <i data-feather="shopping-cart"></i>
+                            <span class="ml-2 text-sm font-medium text-gray-700">0</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="-mr-2 flex items-center sm:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500" aria-controls="mobile-menu" aria-expanded="false">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Categories Header -->
+    <div class="bg-gray-50">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                    Shop by Category
+                </h1>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto">
+                    Browse our wide range of product categories
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Categories Grid -->
+    <div class="bg-white">
+        <div class="max-w-7xl mx-auto py-8 px-4 sm:py-12 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 gap-y-10 gap-x-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 xl:gap-x-8">
+                <!-- Electronics -->
+                <div class="group relative">
+                    <div class="w-full aspect-w-1 aspect-h-1 rounded-lg overflow-hidden bg-gray-200">
+                        <img src="http://static.photos/technology/640x360/1" alt="Electronics" class="w-full h-full object-center object-cover group-hover:opacity-75">
+                        <div class="flex items-end p-4">
+                            <div class="w-full bg-white bg-opacity-90 backdrop-filter backdrop-blur-sm py-2 px-4 rounded-md shadow-sm">
+                                <h3 class="text-lg font-medium text-gray-900">Electronics</h3>
+                                <p class="mt-1 text-sm text-gray-500">42 products</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="products.html?category=electronics" class="mt-4 block text-sm font-medium text-gray-900 hover:text-indigo-600">
+                        Shop Electronics
+                        <span class="absolute inset-0"></span>
+                    </a>
+                </div>
+
+                <!-- Fashion -->
+                <div class="group relative">
+                    <div class="w-full aspect-w-1 aspect-h-1 rounded-lg overflow-hidden bg-gray-200">
+                        <img src="http://static.photos/fashion/640x360/2" alt="Fashion" class="w-full h-full object-center object-cover group-hover:opacity-75">
+                        <div class="flex items-end p-4">
+                            <div class="w-full bg-white bg-opacity-90 backdrop-filter backdrop-blur-sm py-2 px-4 rounded-md shadow-sm">
+                                <h3 class="text-lg font-medium text-gray-900">Fashion</h3>
+                                <p class="mt-1 text-sm text-gray-500">36 products</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="products.html?category=fashion" class="mt-4 block text-sm font-medium text-gray-900 hover:text-indigo-600">
+                        Shop Fashion
+                        <span class="absolute inset-0"></span>
+                    </a>
+                </div>
+
+                <!-- Home & Garden -->
+                <div class="group relative">
+                    <div class="w-full aspect-w-1 aspect-h-1 rounded-lg overflow-hidden bg-gray-200">
+                        <img src="http://static.photos/home/640x360/3" alt="Home & Garden" class="w-full h-full object-center object-cover group-hover:opacity-75">
+                        <div class="flex items-end p-4">
+                            <div class="w-full bg-white bg-opacity-90 backdrop-filter backdrop-blur-sm py-2 px-4 rounded-md shadow-sm">
+                                <h3 class="text-lg font-medium text-gray-900">Home & Garden</h3>
+                                <p class="mt-1 text-sm text-gray-500">28 products</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="products.html?category=home-garden" class="mt-4 block text-sm font-medium text-gray-900 hover:text-indigo-600">
+                        Shop Home & Garden
+                        <span class="absolute inset-0"></span>
+                    </a>
+                </div>
+
+                <!-- Health & Beauty -->
+                <div class="group relative">
+                    <div class="w-full aspect-w-1 aspect-h-1 rounded-lg overflow-hidden bg-gray-200">
+                        <img src="http://static.photos/health/640x360/4" alt="Health & Beauty" class="w-full h-full object-center object-cover group-hover:opacity-75">
+                        <div class="flex items-end p-4">
+                            <div class="w-full bg-white bg-opacity-90 backdrop-filter backdrop-blur-sm py-2 px-4 rounded-md shadow-sm">
+                                <h3 class="text-lg font-medium text-gray-900">Health & Beauty</h3>
+                                <p class="mt-1 text-sm text-gray-500">31 products</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="products.html?category=health-beauty" class="mt-4 block text-sm font-medium text-gray-900 hover:text-indigo-600">
+                        Shop Health & Beauty
+                        <span class="absolute inset-0"></span>
+                    </a>
+                </div>
+
+                <!-- Sports & Outdoors -->
+                <div class="group relative">
+                    <div class="w-full aspect-w-1 aspect-h-1 rounded-lg overflow-hidden bg-gray-200">
+                        <img src="http://static.photos/sport/640x360/5" alt="Sports & Outdoors" class="w-full h-full object-center object-cover group-hover:opacity-75">
+                        <div class="flex items-end p-4">
+                            <div class="w-full bg-white bg-opacity-90 backdrop-filter backdrop-blur-sm py-2 px-4 rounded-md shadow-sm">
+                                <h3 class="text-lg font-medium text-gray-900">Sports & Outdoors</h3>
+                                <p class="mt-1 text-sm text-gray-500">19 products</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="products.html?category=sports-outdoors" class="mt-4 block text-sm font-medium text-gray-900 hover:text-indigo-600">
+                        Shop Sports & Outdoors
+                        <span class="absolute inset-0"></span>
+                    </a>
+                </div>
+
+                <!-- Toys & Games -->
+                <div class="group relative">
+                    <div class="w-full aspect-w-1 aspect-h-1 rounded-lg overflow-hidden bg-gray-200">
+                        <img src="http://static.photos/gaming/640x360/6" alt="Toys & Games" class="w-full h-full object-center object-cover group-hover:opacity-75">
+                        <div class="flex items-end p-4">
+                            <div class="w-full bg-white bg-opacity-90 backdrop-filter backdrop-blur-sm py-2 px-4 rounded-md shadow-sm">
+                                <h3 class="text-lg font-medium text-gray-900">Toys & Games</h3>
+                                <p class="mt-1 text-sm text-gray-500">23 products</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="products.html?category=toys-games" class="mt-4 block text-sm font-medium text-gray-900 hover:text-indigo-600">
+                        Shop Toys & Games
+                        <span class="absolute inset-0"></span>
+                    </a>
+                </div>
+
+                <!-- Pet Supplies -->
+                <div class="group relative">
+                    <div class="w-full aspect-w-1 aspect-h-1 rounded-lg overflow-hidden bg-gray-200">
+                        <img src="http://static.photos/animals/640x360/7" alt="Pet Supplies" class="w-full h-full object-center object-cover group-hover:opacity-75">
+                        <div class="flex items-end p-4">
+                            <div class="w-full bg-white bg-opacity-90 backdrop-filter backdrop-blur-sm py-2 px-4 rounded-md shadow-sm">
+                                <h3 class="text-lg font-medium text-gray-900">Pet Supplies</h3>
+                                <p class="mt-1 text-sm text-gray-500">15 products</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="products.html?category=pet-supplies" class="mt-4 block text-sm font-medium text-gray-900 hover:text-indigo-600">
+                        Shop Pet Supplies
+                        <span class="absolute inset-0"></span>
+                    </a>
+                </div>
+
+                <!-- Automotive -->
+                <div class="group relative">
+                    <div class="w-full aspect-w-1 aspect-h-1 rounded-lg overflow-hidden bg-gray-200">
+                        <img src="http://static.photos/automotive/640x360/8" alt="Automotive" class="w-full h-full object-center object-cover group-hover:opacity-75">
+                        <div class="flex items-end p-4">
+                            <div class="w-full bg-white bg-opacity-90 backdrop-filter backdrop-blur-sm py-2 px-4 rounded-md shadow-sm">
+                                <h3 class="text-lg font-medium text-gray-900">Automotive</h3>
+                                <p class="mt-1 text-sm text-gray-500">12 products</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="products.html?category=automotive" class="mt-4 block text-sm font-medium text-gray-900 hover:text-indigo-600">
+                        Shop Automotive
+                        <span class="absolute inset-0"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Shop</h3>
+                    <ul class="mt-4 space-y-4">
+                        <li><a href="products.html" class="text-base text-gray-300 hover:text-white">All Products</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Categories</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">New Arrivals</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Featured</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Support</h3>
+                    <ul class="mt-4 space-y-4">
+                        <li><a href="contact.html" class="text-base text-gray-300 hover:text-white">Contact Us</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">FAQs</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Shipping Policy</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Returns & Refunds</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Company</h3>
+                    <ul class="mt-4 space-y-4">
+                        <li><a href="about.html" class="text-base text-gray-300 hover:text-white">About Us</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Blog</a></li>
+                        <li><a href="#" class="textbase text-gray-300 hover:text-white">Careers</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Connect</h3>
+                    <ul class="mt-4 space-y-4">
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Facebook</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Instagram</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Twitter</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-gray-700 pt-8 md:flex md:items-center md:justify-between">
+                <div class="flex space-x-6 md:order-2">
+                    <a href="#" class="text-gray-400 hover:text-gray-300">
+                        <i data-feather="facebook" class="h-6 w-6"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-gray-300">
+                        <i data-feather="instagram" class="h-6 w-6"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-gray-300">
+                        <i data-feather="twitter" class="h-6 w-6"></i>
+                    </a>
+                </div>
+                <p class="mt-8 text-base text-gray-400 md:mt-0 md:order-1">
+                    &copy; 2023 DropShipDreams. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
